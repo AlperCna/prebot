@@ -1,3 +1,7 @@
+> **English Overview:** PreBot is a real-time teammate-matching web app (PWA) and Discord bot built with **.NET 10, Blazor Interactive Server, SignalR, and Web Push**. It solves the 4-player Ranked Flex bottleneck in League of Legends (TR) by notifying available players in expanding role/rank waves (5 → 10 → 15), allocating the slot to the first who accepts, enforcing per-user/IP rate limits & cooldowns, and tracking public fill-rate and p90 time-to-fill metrics.
+
+---
+
 # PreBot: Flex için anında 5. kişi
 
 **Ranked Flex'e 4 kişiyle girilemiyor.** Riot yalnızca 1, 2, 3 ya da 5 kişilik partilere izin veriyor; dört kişi kaldığında ya 5.'yi bulacaksınız ya da dereceli oynamayacaksınız.
